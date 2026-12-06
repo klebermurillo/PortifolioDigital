@@ -10,11 +10,6 @@
   <meta property="og:title" content="Murilo Quitzau | Portfólio Digital">
   <meta property="og:description" content="Analista de Tecnologia e Dados com experiência em Power BI, Power Platform, Databricks,Python, SQL, automação e projetos de infraestrutura.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://github.com/klebermurillo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-
   <style>
     :root {
       --bg-main: #081326;
@@ -1133,7 +1128,8 @@
       }
 
       .nav-links a,
-      .theme-toggle {
+      .theme-toggle,
+      .language-toggle {
         width: 100%;
         text-align: left;
       }
@@ -1208,6 +1204,7 @@
       <a href="#habilidades" data-section="habilidades" id="nav-habilidades">Habilidades</a>
       <a href="#experiencia" data-section="experiencia" id="nav-experiencia">Experiência</a>
       <a href="#contato" data-section="contato" id="nav-contato">Contato</a>
+      <button id="language-toggle" class="theme-toggle language-toggle" type="button" aria-label="Switch to English">EN</button>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema">Tema: Escuro</button>
     </div>
   </nav>
@@ -1244,7 +1241,7 @@
               <path d="M8.7 8.2c.2-.4.4-.4.7-.4h.4c.2 0 .3.1.4.4l.7 1.6c.1.3.1.4 0 .6l-.5.6c-.2.2-.2.3-.1.5.3.6.8 1.1 1.4 1.5.5.3.9.5 1.2.6.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.5.7c.3.1.4.2.4.4 0 .3-.2 1-.6 1.3-.4.4-1 .7-1.7.7-.5 0-1.2-.2-2.1-.6-1.1-.5-2.1-1.3-2.9-2.3-.7-.8-1.1-1.7-1.2-2.4-.1-.7.2-1.4.6-1.8Z" />
             </svg>
           </a>
-          <a class="hero-quick-link" href="Murilo_Quitzau_Curriculo.pdf" download="Murilo_Quitzau_Curriculo.pdf" aria-label="Baixar currículo em PDF" title="Baixar currículo">
+          <a class="hero-quick-link" href="Murilo_Quitzau_Curriculo.pdf" data-resume-link download="Murilo_Quitzau_Curriculo.pdf" aria-label="Baixar currículo em PDF" title="Baixar currículo">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 3v12m0 0 4-4m-4 4-4-4" />
               <path d="M5 16v4h14v-4" />
@@ -1865,10 +1862,42 @@
     <div class="experience stagger">
       <article class="job">
         <div class="job-head">
-          <h3>Project Planner Analyst</h3>
-          <span class="period">2026 - Atual</span>
+          <h3>Analista de TI Pleno</h3>
+          <span class="period">Jan 2027 - início previsto</span>
         </div>
-        <p>Comgás - Grandes Interligações | Turner &amp; Townsend (terceirizado)</p>
+        <p>Vermeer</p>
+        <ul>
+          <li>Atuação na sustentação, evolução e melhoria dos sistemas corporativos, com foco em SAP Business One.</li>
+          <li>Análise de demandas e processos de negócio, propondo melhorias e soluções aderentes.</li>
+          <li>Análise e resolução de incidentes relacionados aos sistemas corporativos.</li>
+          <li>Realização de homologações, testes e validações de sistemas.</li>
+          <li>Apoio a projetos de implantação, atualização e evolução de sistemas.</li>
+          <li>Desenvolvimento e análise de consultas SQL para suporte às áreas de negócio.</li>
+          <li>Desenvolvimento, manutenção e aprimoramento de dashboards em Power BI.</li>
+          <li>Análise de dados para identificar oportunidades e insights para o negócio.</li>
+          <li>Garantia da qualidade e consistência das informações corporativas.</li>
+          <li>Análise de causa raiz de inconsistências cadastrais e de dados.</li>
+          <li>Apoio a integrações entre plataformas corporativas.</li>
+          <li>Desenvolvimento ou apoio a automações com Power Automate e APIs, com Python como diferencial.</li>
+          <li>Parceria com as áreas de negócio para traduzir necessidades em soluções tecnológicas.</li>
+          <li>Identificação de oportunidades de melhoria contínua e redução de atividades manuais.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Analista de dados / Project Planner Analyst</h3>
+          <span class="period">Mar 2026 - Nov 2026</span>
+        </div>
+        <p>Turner &amp; Townsend · Consultoria</p>
+        <p><strong>Rumo · Analista de dados · Mar - Set 2026</strong></p>
+        <ul>
+          <li>Desenvolvimento de dashboards e KPIs estratégicos com integração de múltiplas fontes.</li>
+          <li>Automação de processos e desenvolvimento de aplicações internas com Power Apps e interfaces web.</li>
+          <li>Integração com SAP, Primavera P6 e SharePoint; tratamento de dados com Python.</li>
+          <li>Atuação como Embaixador de Dados e desenvolvimento de sistema para acompanhamento de demandas.</li>
+        </ul>
+        <p><strong>Comgás - Grandes Interligações · Project Planner Analyst · Set - Nov 2026</strong></p>
         <ul>
           <li>Planejamento de projeto com análise de dados, indicadores e acompanhamento de desvios de custos, quantitativos e produtividade.</li>
           <li>Automação e otimização de processos com Excel, Power BI, Power Apps e Power Automate.</li>
@@ -1879,22 +1908,16 @@
 
       <article class="job">
         <div class="job-head">
-          <h3>Analista de Dados e Automação</h3>
-          <span class="period">2025 - 2026</span>
+          <h3>Analista</h3>
+          <span class="period">Jul 2025 - Mar 2026</span>
         </div>
-        <p>Rumo Logística - VP de Infraestrutura | Turner &amp; Townsend (terceirizado)</p>
-        <ul>
-          <li>Desenvolvimento de dashboards e KPIs estratégicos com integração de múltiplas fontes.</li>
-          <li>Automação de processos e desenvolvimento de aplicações internas com Power Apps e interfaces web.</li>
-          <li>Integração com SAP, Primavera P6 e SharePoint; tratamento de dados com Python.</li>
-          <li>Atuação como Embaixador de Dados e desenvolvimento de sistema para acompanhamento de demandas.</li>
-        </ul>
+        <p>IDG Engenharia e Consultoria · alocado na Rumo</p>
       </article>
 
       <article class="job">
         <div class="job-head">
           <h3>Estágio em Controladoria Financeira</h3>
-          <span class="period">2024 - 2025</span>
+          <span class="period">Abr 2024 - Jul 2025</span>
         </div>
         <p>EMS - Logística, estoque e automações</p>
         <ul>
@@ -1944,8 +1967,8 @@
         <span class="contact-label">Currículo PDF</span>
         <span class="contact-value">Visualize no navegador ou faça o download</span>
         <div class="contact-actions">
-          <a class="contact-action" href="Murilo_Quitzau_Curriculo.pdf" target="_blank" rel="noopener">Ver prévia</a>
-          <a class="contact-action" href="Murilo_Quitzau_Curriculo.pdf" download="Murilo_Quitzau_Curriculo.pdf">Baixar PDF</a>
+          <a class="contact-action" href="Murilo_Quitzau_Curriculo.pdf" data-resume-link target="_blank" rel="noopener">Ver prévia</a>
+          <a class="contact-action" href="Murilo_Quitzau_Curriculo.pdf" data-resume-link download="Murilo_Quitzau_Curriculo.pdf">Baixar PDF</a>
         </div>
       </div>
     </div>
@@ -1981,6 +2004,344 @@
 
 <script>
   var THEME_STORAGE_KEY = "portfolio-theme";
+  var LANGUAGE_STORAGE_KEY = "portfolio-language";
+  var currentLanguage = "pt";
+  var englishTranslations = {
+    "Portfólio Digital | Murilo Quitzau": "Digital Portfolio | Murilo Quitzau",
+    "Início": "Home", "Sobre": "About", "Tecnologias": "Technologies", "Projetos": "Projects",
+    "Habilidades": "Skills", "Experiência": "Experience", "Contato": "Contact",
+    "Tema: Escuro": "Theme: Dark", "Tema: Claro": "Theme: Light",
+    "Portfólio Digital": "Digital Portfolio", "Explorar Projetos": "Explore Projects",
+    "Falar Comigo": "Get in Touch", "Visão Rápida": "At a Glance", "Foco Principal": "Main Focus",
+    "Automação + Dados + Soluções Digitais": "Automation + Data + Digital Solutions",
+    "Stack de Maior Atuação": "Core Technologies", "Power BI, Power Apps, Power Automate, Excel, SQL e Python": "Power BI, Power Apps, Power Automate, Excel, SQL, and Python",
+    "Contexto": "Environment", "Ambientes corporativos de alta complexidade": "Complex corporate environments",
+    "Objetivo": "Goal", "Eficiência operacional e decisão orientada a dados": "Operational efficiency and data-driven decisions",
+    "Automações": "Automations", "Redução mensal estimada de esforço operacional": "Estimated monthly reduction in operational effort",
+    "+460h/mês": "+460h/month",
+    "Dashboards com ganho estimado de 240h/mês (cálculo unitário por BI)": "Dashboards with an estimated 240 hours/month saved (calculated per BI)",
+    "Aplicações com ganho estimado de 60h/mês (cálculo por processo no Power Apps)": "Applications with an estimated 60 hours/month saved (calculated per Power Apps process)",
+    "Fluxos com ganho estimado de 160h/mês (consolidado das automações)": "Workflows with an estimated 160 hours/month saved (automation total)",
+    "Metodologia dos números: estimativa construída por unidade de entrega (por BI), por processo nas aplicações em Power Apps e consolidação do conjunto de automações.": "Methodology: estimates are based on each BI deliverable, each process in Power Apps applications, and the combined automation portfolio.",
+    "Sobre Mim": "About Me", "Da análise ao produto digital": "From analysis to digital products",
+    "Sou Analista de Tecnologia e Dados, com atuação em planejamento de projetos, análise de dados, automação de processos e desenvolvimento de soluções digitais para apoiar a operação e decisões estratégicas.": "I am a Technology and Data Analyst with experience in project planning, data analysis, process automation, and digital solution development to support operations and strategic decision-making.",
+    "Integro dados de diferentes fontes e transformo necessidades de negócio em ferramentas de gestão, indicadores e aplicações usando Power BI, Power Apps, Power Automate, Excel, Python e SQL.": "I integrate data from different sources and turn business needs into management tools, KPIs, and applications using Power BI, Power Apps, Power Automate, Excel, Python, and SQL.",
+    "Este portfólio apresenta informações profissionais públicas. Detalhes internos, dados sensíveis e contextos confidenciais foram omitidos ou adaptados.": "This portfolio presents public professional information. Internal details, sensitive data, and confidential contexts have been omitted or adapted.",
+    "Sou um profissional orientado a resultado, com perfil analítico, estruturado e visão de produto. Combino planejamento, organização e pensamento criativo para transformar dores operacionais em fluxos automáticos, painéis de monitoramento e aplicações que facilitem a rotina de times técnicos e de negócio.": "I am results-oriented, analytical, structured, and product-minded. I combine planning, organization, and creative thinking to turn operational challenges into automated workflows, monitoring dashboards, and applications that simplify the work of technical and business teams.",
+    "Como eu penso": "How I Think", "Problema primeiro, ferramenta depois": "Problem first, tool second",
+    "Antes de desenvolver, mapeio processo, gargalo e objetivo de negócio. Isso permite construir uma solução enxuta, com governança e adoção real.": "Before development, I map processes, bottlenecks, and business goals to build lean solutions with sound governance and real-world adoption.",
+    "Como eu entrego": "How I Deliver", "Dados confiáveis e experiência clara": "Reliable data and clear experiences",
+    "Unifico fontes, estruturo métricas e crio interfaces intuitivas para acelerar a tomada de decisão com segurança e autonomia.": "I unify data sources, define metrics, and create intuitive interfaces for faster, more confident, and independent decisions.",
+    "Como eu trabalho": "How I Work", "Autonomia com colaboração": "Autonomy through collaboration",
+    "Atuo com iniciativa, comunicação clara e atenção ao contexto. Busco envolver as pessoas certas em cada decisão, alinhar expectativas e criar soluções práticas que funcionem no dia a dia das equipes.": "I take initiative, communicate clearly, and stay attentive to context. I involve the right people in decisions, align expectations, and build practical solutions that work for teams day to day.",
+    "Como eu evoluo": "How I Grow", "Aprendizado contínuo": "Continuous learning",
+    "Tenho interesse constante em novas tecnologias e boas práticas de arquitetura, automação e engenharia de dados para ampliar o impacto das soluções.": "I continuously explore new technologies and best practices in architecture, automation, and data engineering to increase the impact of my work.",
+    "Ferramentas e nível de atuação": "Tools and proficiency", "Níveis baseados na minha experiência prática em projetos corporativos.": "Proficiency levels are based on my hands-on experience in corporate projects.",
+    "Avançado": "Advanced", "Intermediário": "Intermediate", "Análise de dados": "Data analysis",
+    "Sistemas corporativos": "Enterprise systems",
+    "Escala de proficiência voltada para posicionamento em recrutamento. Pode ser ajustada conforme vaga e contexto técnico.": "Proficiency levels are intended for recruiting and can be tailored to the role and technical context.",
+    "Casos públicos de solução": "Public solution case studies",
+    "Cada case resume desafio, solução, tecnologias e resultado. Conteúdos sensíveis foram anonimizados.": "Each case study summarizes the challenge, solution, technologies, and outcome. Sensitive details have been anonymized.",
+    "Desafio": "Challenge", "Solução": "Solution", "Resultado": "Outcome",
+    "Simulador Financeiro e Regulatório de CAPEX": "CAPEX Financial and Regulatory Simulator",
+    "As análises de investimentos dependiam de cronogramas, controles financeiros e documentos regulatórios distribuídos em diferentes bases, exigindo simulações manuais lentas e com alto esforço.": "Investment analysis relied on schedules, financial controls, and regulatory documents spread across different sources, making manual simulations slow and labor-intensive.",
+    "Desenvolvi uma aplicação corporativa para simular postergação e antecipação de obras, comparar Baseline e cenário projetado, calcular CAPEX Regulatório e CAPEX Real, analisar Curva S, simular multas regulatórias e pagamento de outorgas, com processamento individual ou em massa e geração automática de relatórios executivos em HTML.": "I developed a corporate application to simulate project delays and advances, compare baseline and projected scenarios, calculate regulatory and actual CAPEX, analyze S-curves, model regulatory fines and concession payments, process scenarios individually or in batches, and automatically generate executive HTML reports.",
+    "O processo foi transformado em uma ferramenta digital de apoio estratégico à decisão, acelerando a avaliação de impactos financeiros e regulatórios antes de mudanças no planejamento.": "The process became a digital strategic decision-support tool, accelerating the assessment of financial and regulatory impacts before planning changes.",
+    "Tarifador Corporativo para Formação de Custos": "Corporate Cost Estimation Tool",
+    "A formação de custos dependia de planilhas complexas e cálculos manuais com múltiplos componentes financeiros e operacionais, dificultando padronização e reaproveitamento em diferentes cenários.": "Cost estimation relied on complex spreadsheets and manual calculations across many financial and operational components, making standardization and reuse across scenarios difficult.",
+    "Estruturei um motor de cálculo para consolidar mão de obra, encargos, benefícios, materiais, veículos, equipamentos, custos operacionais, horas e turnos, além de mapear e documentar regras de negócio. O projeto evoluiu de protótipo em Excel/VBA para aplicação corporativa em Power Apps.": "I built a calculation engine to consolidate labor, payroll costs, benefits, materials, vehicles, equipment, operating costs, hours, and shifts, while mapping and documenting business rules. The project evolved from an Excel/VBA prototype into a corporate Power Apps application.",
+    "A solução automatizou cálculos complexos, reduziu a dependência de manipulações manuais e criou uma metodologia padronizada para composição de custos em áreas de Engenharia, Projetos, Custos e Gestão.": "The solution automated complex calculations, reduced manual data handling, and established a standardized cost composition methodology for Engineering, Projects, Cost, and Management teams.",
+    "Excel Avançado": "Advanced Excel", "Engenharia de Custos": "Cost Engineering",
+    "Modelagem Financeira": "Financial Modeling", "Regras de Negócio": "Business Rules",
+    "Plataforma de Business Intelligence e Automação para Infraestrutura": "Business Intelligence and Automation Platform for Infrastructure",
+    "Informações de gestão de projetos estavam distribuídas em diferentes sistemas, dificultando consolidação, acompanhamento de indicadores e tomada de decisão.": "Project management information was spread across multiple systems, making it difficult to consolidate data, track KPIs, and make decisions.",
+    "Desenvolvi um ecossistema de soluções com dashboards em Power BI, KPIs operacionais e estratégicos, automações com Power Automate, aplicações em Power Apps e integrações com SAP, Primavera P6 e SharePoint.": "I developed an ecosystem of solutions featuring Power BI dashboards, operational and strategic KPIs, Power Automate workflows, Power Apps, and integrations with SAP, Primavera P6, and SharePoint.",
+    "As soluções elevaram a confiabilidade das informações, reduziram atividades manuais e ampliaram a capacidade analítica das áreas de negócio com decisões orientadas a dados.": "These solutions improved information reliability, reduced manual work, and strengthened business teams' analytical capabilities and data-driven decision-making.",
+    "Portal Corporativo de Gestão de Demandas e Soluções Digitais": "Corporate Portal for Demand Management and Digital Solutions",
+    "As solicitações eram conduzidas por e-mails, planilhas, arquivos compartilhados e canais distintos, reduzindo a rastreabilidade, a visibilidade das prioridades e o acompanhamento das entregas.": "Requests were handled through emails, spreadsheets, shared files, and separate channels, limiting traceability, priority visibility, and delivery tracking.",
+    "Desenvolvi um portal inspirado em plataformas de gestão de serviços para controlar o ciclo completo das demandas: abertura com anexos, análise, definição de responsáveis, priorização, documentação, histórico de decisões e biblioteca de soluções. A arquitetura integra Power Apps, SharePoint Lists, Power Automate e Power BI, com componentes personalizados em HTML, CSS e JavaScript.": "I developed a service-management-inspired portal for the full request lifecycle: submission with attachments, analysis, ownership, prioritization, documentation, decision history, and a solution library. It integrates Power Apps, SharePoint Lists, Power Automate, and Power BI, with custom HTML, CSS, and JavaScript components.",
+    "A solução centraliza uma operação antes descentralizada, padroniza os processos, fortalece a governança documental e oferece indicadores para monitorar volume, status, responsáveis e tempos de atendimento.": "The solution centralizes a previously decentralized operation, standardizes processes, strengthens document governance, and provides KPIs for volume, status, ownership, and response times.",
+    "Gestão de Demandas": "Demand Management", "Governança de Dados": "Data Governance",
+    "Galeria de Projetos": "Project Gallery",
+    "Espaço para adicionar capturas de dashboards, telas de aplicações, fluxogramas e diagramas.": "A space for dashboard screenshots, application screens, flowcharts, and diagrams.",
+    "Ver detalhes": "View details", "Principais benefícios": "Key benefits",
+    "Fluxo automatizado integrado ao Power Apps responsável pelo processamento das solicitações realizadas pelos usuários. Após o upload dos documentos na aplicação, a automação cria toda a estrutura de pastas e subpastas no SharePoint de forma padronizada, realiza validações de documentos obrigatórios e envia notificações automáticas por e-mail informando atualizações, pendências ou ausência de arquivos.": "An automated workflow integrated with Power Apps processes user requests. After documents are uploaded, it creates a standardized SharePoint folder structure, validates required documents, and emails updates about changes, pending items, or missing files.",
+    "A solução elimina atividades operacionais repetitivas e garante maior controle sobre a gestão documental.": "The solution eliminates repetitive operational tasks and provides greater control over document management.",
+    "Integração nativa entre Power Apps, Power Automate e SharePoint.": "Native integration between Power Apps, Power Automate, and SharePoint.",
+    "Criação automática de estruturas documentais complexas.": "Automatic creation of complex document structures.",
+    "Controle de documentos obrigatórios.": "Required document tracking.",
+    "Alertas automáticos de atualização e pendência.": "Automatic alerts for updates and outstanding items.",
+    "Padronização dos processos.": "Process standardization.",
+    "Redução de erros manuais.": "Fewer manual errors.",
+    "Ganho de produtividade operacional.": "Improved operational productivity.",
+    "Ver explicação completa": "View full details",
+    "Aplicação Corporativa para Simulação e Governança": "Corporate Application for Simulation and Governance",
+    "Aplicação corporativa desenvolvida em Power Apps para centralizar análises, simulações e acompanhamento de indicadores estratégicos. A solução oferece interface intuitiva para consulta de informações, avaliação de cenários, suporte à tomada de decisão e acesso integrado a diferentes módulos de gestão.": "A corporate Power Apps application that centralizes analysis, simulations, and strategic KPI monitoring. Its intuitive interface supports information lookup, scenario evaluation, decision-making, and access to multiple management modules.",
+    "O resultado é maior agilidade, autonomia e consistência no uso das informações estratégicas.": "The result is greater speed, autonomy, and consistency in using strategic information.",
+    "Centralização das informações estratégicas.": "Centralized strategic information.",
+    "Interface amigável e de fácil utilização.": "User-friendly interface.",
+    "Simulação de cenários e análises de impacto.": "Scenario simulation and impact analysis.",
+    "Acesso rápido aos indicadores de negócio.": "Quick access to business KPIs.",
+    "Apoio à tomada de decisão gerencial.": "Support for management decision-making.",
+    "Dashboard Automatizado de CapEx e Forecast": "Automated CapEx and Forecast Dashboard",
+    "Dashboard desenvolvido em Power BI para acompanhamento de CapEx, orçamento e forecast, totalmente integrado às bases corporativas. A solução realiza atualização automática dos indicadores sempre que novos dados são disponibilizados nas fontes de informação.": "A Power BI dashboard for CapEx, budget, and forecast monitoring, integrated with corporate data sources. KPIs refresh automatically as new data becomes available.",
+    "Isso garante visibilidade em tempo real da execução financeira, desvios orçamentários e projeções futuras para suporte à tomada de decisão.": "This provides real-time visibility into financial execution, budget variances, and forecasts to support decision-making.",
+    "Atualização automática dos dados.": "Automatic data refresh.",
+    "Monitoramento contínuo de CapEx e Forecast.": "Continuous CapEx and forecast monitoring.",
+    "Eliminação de consolidações manuais.": "Eliminates manual consolidation.",
+    "Maior confiabilidade das informações.": "Improved information reliability.",
+    "Visão executiva e operacional em tempo real.": "Real-time executive and operational views.",
+    "Arquitetura de Integração e Camada Analítica": "Integration Architecture and Analytics Layer",
+    "Arquitetura de dados concebida para centralizar e transformar informações provenientes de sistemas corporativos em uma plataforma analítica unificada. Utilizando Databricks como camada principal de processamento, os dados são ingeridos, tratados, enriquecidos e organizados em camadas Bronze, Silver e Gold.": "A data architecture designed to centralize and transform information from corporate systems in a unified analytics platform. Databricks is the main processing layer, where data is ingested, cleaned, enriched, and organized into Bronze, Silver, and Gold layers.",
+    "Após o processamento, os dados são disponibilizados para consumo por soluções analíticas e aplicações corporativas, permitindo análises em tempo real e suporte estratégico à tomada de decisão.": "Processed data is made available to analytics solutions and corporate applications, enabling real-time analysis and strategic decision support.",
+    "Integração de múltiplos sistemas corporativos.": "Integration across multiple corporate systems.",
+    "Processamento e tratamento centralizado de dados no Databricks.": "Centralized data processing in Databricks.",
+    "Estruturação em camadas Bronze, Silver e Gold para maior confiabilidade.": "Bronze, Silver, and Gold layers for greater reliability.",
+    "Governança, segurança e rastreabilidade dos dados.": "Data governance, security, and traceability.",
+    "Disponibilização de informações para Power BI e Power Apps.": "Data availability for Power BI and Power Apps.",
+    "Redução do tempo de consolidação e preparação de dados.": "Reduced data consolidation and preparation time.",
+    "Base escalável para análises avançadas e automações corporativas.": "A scalable foundation for advanced analytics and corporate automation.",
+    "Portal centralizado para solicitar e acompanhar demandas, consultar soluções já desenvolvidas e acessar referências da equipe. A tela inicial organiza os principais caminhos da jornada em um ambiente único e orientado ao usuário.": "A centralized portal to submit and track requests, explore existing solutions, and access team resources. Its home screen brings key user journeys together in one place.",
+    "A solução conecta pessoas, processos e dados para substituir controles descentralizados por uma operação mais rastreável, transparente e orientada por indicadores.": "The solution connects people, processes, and data, replacing decentralized tracking with a more traceable, transparent, KPI-driven operation.",
+    "Abertura e acompanhamento centralizados de solicitações.": "Centralized request submission and tracking.",
+    "Catálogo para reutilização de soluções e conhecimento.": "A catalog for reusing solutions and knowledge.",
+    "Governança de documentos, decisões e entregas.": "Governance of documents, decisions, and deliverables.",
+    "Visibilidade de prioridades, responsáveis e status.": "Visibility into priorities, owners, and status.",
+    "Base integrada para automações e indicadores em Power BI.": "An integrated foundation for automation and Power BI reporting.",
+    "Antes e Depois": "Before and After",
+    "Comparativos de transformação de processo para demonstrar valor entregue.": "Process transformation examples that demonstrate value delivered.",
+    "Consolidação de Indicadores": "KPI Consolidation", "Antes:": "Before:", "Depois:": "After:",
+    "Atualização manual de planilhas e baixa visibilidade de prioridade.": "Manual spreadsheet updates and limited visibility into priorities.",
+    "Indicadores centralizados em dashboard com atualização e leitura padronizada.": "Centralized KPIs in a dashboard with standardized refresh and reporting.",
+    "Fluxo informal, sem trilha de auditoria e sem SLA definido.": "An informal process with no audit trail or defined SLA.",
+    "Aplicação com status, histórico e responsabilidade por etapa.": "An application with status, history, and ownership at each stage.",
+    "Aprovação Operacional": "Operational Approval",
+    "Aprovações descentralizadas e alto risco de atraso.": "Decentralized approvals and a high risk of delays.",
+    "Automação com alertas, gatilhos e visibilidade de pendências.": "Automation with alerts, triggers, and visibility into outstanding items.",
+    "O que eu sei fazer": "What I Do",
+    "Competências práticas aplicadas em projetos de dados, automação e transformação digital.": "Practical skills applied to data, automation, and digital transformation projects.",
+    "Power BI de ponta a ponta": "End-to-end Power BI",
+    "Modelagem, DAX, construção de KPIs, dashboards executivos, drill-down e storytelling com dados.": "Data modeling, DAX, KPI development, executive dashboards, drill-down analysis, and data storytelling.",
+    "Apps corporativos low-code": "Low-code corporate apps",
+    "Formulários, CRUDs, integrações, componentes reutilizáveis e aplicações com foco em adoção.": "Forms, CRUD operations, integrations, reusable components, and adoption-focused applications.",
+    "Processos automatizados": "Automated processes",
+    "Fluxos de aprovação, notificações, integração entre serviços e redução de tarefas repetitivas.": "Approval workflows, notifications, service integrations, and fewer repetitive tasks.",
+    "Dados": "Data", "Tratamento e preparação": "Data processing and preparation",
+    "ETL, qualidade de dados, consultas SQL, organização de base analítica e suporte à governança.": "ETL, data quality, SQL queries, analytics data organization, and governance support.",
+    "Excel avançado": "Advanced Excel", "Power Query e VBA": "Power Query and VBA",
+    "Tratamento, consolidação e análise de dados, com automação de rotinas e apoio ao planejamento.": "Data processing, consolidation, and analysis, with routine automation and planning support.",
+    "Planejamento": "Planning", "Primavera P6 e SAP": "Primavera P6 and SAP",
+    "Integração de sistemas corporativos e informações de planejamento para acompanhamento de projetos.": "Integrating corporate systems and planning information to track projects.",
+    "Integração": "Integration",
+    "Conexão entre plataformas para criar fluxo de informação confiável e decisões mais rápidas.": "Connecting platforms to create reliable information flows and faster decisions.",
+    "Soft Skills": "Soft Skills", "Execução com colaboração": "Collaborative execution",
+    "Pensamento analítico, comunicação clara, proatividade e atuação próxima às áreas de negócio.": "Analytical thinking, clear communication, initiative, and close collaboration with business teams.",
+    "Formação Acadêmica": "Education", "Estudos em andamento e trajetória": "Ongoing studies and academic background",
+    "Cursando": "In progress", "Análise e Desenvolvimento de Sistemas": "Systems Analysis and Development",
+    "FATEC · conclusão prevista em 2026": "FATEC · expected completion in 2026",
+    "Data Science: Análises para Saúde e Medicina": "Data Science: Analysis for Health and Medicine",
+    "Alura · conclusão prevista em 2026": "Alura · expected completion in 2026",
+    "Formação iniciada": "Studies begun",
+    "Engenharia de Bioprocessos e Biotecnologia": "Bioprocess Engineering and Biotechnology",
+    "UNISO · curso incompleto": "UNISO · not completed", "Ciência da Computação": "Computer Science",
+    "IFSP · curso incompleto": "IFSP · not completed", "Experiência Profissional": "Professional Experience",
+    "Atuação orientada a resultado": "Results-driven experience",
+    "Histórico resumido em formato público, com foco em responsabilidades e impacto.": "A public summary of my experience, focused on responsibilities and impact.",
+    "Analista de TI Pleno": "Mid-Level IT Analyst", "Jan 2027 - início previsto": "Jan 2027 - upcoming",
+    "Atuação na sustentação, evolução e melhoria dos sistemas corporativos, com foco em SAP Business One.": "Support, enhancement, and continuous improvement of corporate systems, with a focus on SAP Business One.",
+    "Análise de demandas e processos de negócio, propondo melhorias e soluções aderentes.": "Analyze business requests and processes, proposing suitable improvements and solutions.",
+    "Análise e resolução de incidentes relacionados aos sistemas corporativos.": "Analyze and resolve incidents related to corporate systems.",
+    "Realização de homologações, testes e validações de sistemas.": "Conduct user acceptance, testing, and system validation.",
+    "Apoio a projetos de implantação, atualização e evolução de sistemas.": "Support system implementation, upgrade, and enhancement projects.",
+    "Desenvolvimento e análise de consultas SQL para suporte às áreas de negócio.": "Develop and analyze SQL queries to support business teams.",
+    "Desenvolvimento, manutenção e aprimoramento de dashboards em Power BI.": "Develop, maintain, and improve Power BI dashboards.",
+    "Análise de dados para identificar oportunidades e insights para o negócio.": "Analyze data to identify business opportunities and insights.",
+    "Garantia da qualidade e consistência das informações corporativas.": "Ensure the quality and consistency of corporate information.",
+    "Análise de causa raiz de inconsistências cadastrais e de dados.": "Perform root-cause analysis of master data and data inconsistencies.",
+    "Apoio a integrações entre plataformas corporativas.": "Support integrations between corporate platforms.",
+    "Desenvolvimento ou apoio a automações com Power Automate e APIs, com Python como diferencial.": "Develop or support automations using Power Automate and APIs; Python is an additional advantage.",
+    "Parceria com as áreas de negócio para traduzir necessidades em soluções tecnológicas.": "Partner with business teams to translate needs into technology solutions.",
+    "Identificação de oportunidades de melhoria contínua e redução de atividades manuais.": "Identify opportunities for continuous improvement and reducing manual work.",
+    "Mar 2026 - Nov 2026": "Mar 2026 - Nov 2026",
+    "Jul 2025 - Mar 2026": "Jul 2025 - Mar 2026",
+    "Abr 2024 - Jul 2025": "Apr 2024 - Jul 2025",
+    "Analista de dados / Project Planner Analyst": "Data Analyst / Project Planner Analyst",
+    "Turner & Townsend · Consultoria": "Turner & Townsend · Consulting",
+    "Rumo · Analista de dados · Mar - Set 2026": "Rumo · Data Analyst · Mar - Sep 2026",
+    "Comgás - Grandes Interligações · Project Planner Analyst · Set - Nov 2026": "Comgás - Major Interconnections · Project Planner Analyst · Sep - Nov 2026",
+    "IDG Engenharia e Consultoria · alocado na Rumo": "IDG Engenharia e Consultoria · assigned to Rumo",
+    "Analista": "Analyst",
+    "Planejamento de projeto com análise de dados, indicadores e acompanhamento de desvios de custos, quantitativos e produtividade.": "Project planning using data analysis and KPIs, tracking cost, quantity, and productivity variances.",
+    "Automação e otimização de processos com Excel, Power BI, Power Apps e Power Automate.": "Automated and optimized processes with Excel, Power BI, Power Apps, and Power Automate.",
+    "Tratamento, integração e validação de dados de diferentes fontes, com uso de Python em análises exploratórias.": "Processed, integrated, and validated data from multiple sources, using Python for exploratory analysis.",
+    "Estruturação de sistema para abertura, centralização e acompanhamento de demandas.": "Designed a system to submit, centralize, and track requests.",
+    "Analista de Dados e Automação": "Data and Automation Analyst",
+    "Desenvolvimento de dashboards e KPIs estratégicos com integração de múltiplas fontes.": "Developed dashboards and strategic KPIs by integrating multiple data sources.",
+    "Automação de processos e desenvolvimento de aplicações internas com Power Apps e interfaces web.": "Automated processes and developed internal applications with Power Apps and web interfaces.",
+    "Integração com SAP, Primavera P6 e SharePoint; tratamento de dados com Python.": "Integrated SAP, Primavera P6, and SharePoint; processed data with Python.",
+    "Atuação como Embaixador de Dados e desenvolvimento de sistema para acompanhamento de demandas.": "Served as a Data Ambassador and developed a request-tracking system.",
+    "Estágio em Controladoria Financeira": "Financial Controlling Intern",
+    "EMS - Logística, estoque e automações": "EMS - Logistics, inventory, and automation",
+    "Análise de dados de custos e eficiência operacional, com apoio à consolidação de informações financeiras.": "Analyzed cost and operational efficiency data and supported financial data consolidation.",
+    "Tratamento de dados com Python e apoio à automação de processos da área jurídica.": "Processed data with Python and supported automation of legal team processes.",
+    "Contato com aplicações de dados em bioinformática e ciências biológicas.": "Exposure to data applications in bioinformatics and biological sciences.",
+    "Versão pública: descrições de atividades foram resumidas e detalhes internos foram omitidos para preservar a confidencialidade.": "Public version: responsibilities have been summarized and internal details omitted to protect confidentiality.",
+    "Vamos construir algo relevante?": "Let's build something meaningful.",
+    "Aberto a oportunidades em tecnologia, dados, automação e desenvolvimento de soluções corporativas.": "Open to opportunities in technology, data, automation, and corporate solution development.",
+    "Currículo PDF": "Resume PDF", "Visualize no navegador ou faça o download": "View in your browser or download",
+    "Ver prévia": "Preview", "Baixar PDF": "Download PDF", "Detalhes": "Details",
+    "© 2026 - Murilo Quitzau - Portfólio Digital Público": "© 2026 - Murilo Quitzau - Public Digital Portfolio",
+    "Excel, Power Query e VBA": "Excel, Power Query, and VBA",
+    "Excel/VBA + Power Apps": "Excel/VBA + Power Apps",
+    "Análise de Cenários": "Scenario Analysis",
+    "Business Intelligence": "Business Intelligence",
+    "BI + Automação + Integração": "BI + Automation + Integration",
+    "Automação Inteligente de Gestão Documental": "Intelligent Document Management Automation",
+    "Aplicação": "Application",
+    "Arquitetura": "Architecture",
+    "Dashboard": "Dashboard",
+    "Fluxo": "Workflow",
+    "Portal Corporativo": "Corporate Portal",
+    "Databricks + SAP + Primavera + Power Platform": "Databricks + SAP + Primavera + Power Platform",
+    "Power Apps + Power Automate": "Power Apps + Power Automate",
+    "Power Automate + SharePoint": "Power Automate + SharePoint",
+    "Power Platform + Governança": "Power Platform + Governance",
+    "1 / 5 · Fluxo automatizado, aplicação corporativa, dashboard analítico, arquitetura de dados e portal corporativo.": "1 / 5 · Automated workflow, corporate application, analytics dashboard, data architecture, and corporate portal.",
+    "1 / 5 · Automação documental com Power Automate, Power Apps e SharePoint.": "1 / 5 · Document automation with Power Automate, Power Apps, and SharePoint.",
+    "2 / 5 · Aplicação corporativa para análise, simulação e governança.": "2 / 5 · Corporate application for analysis, simulation, and governance.",
+    "3 / 5 · Dashboard automatizado para CapEx, orçamento e forecast.": "3 / 5 · Automated dashboard for CapEx, budget, and forecast.",
+    "4 / 5 · Arquitetura analítica com integração entre sistemas corporativos.": "4 / 5 · Analytics architecture integrating corporate systems.",
+    "5 / 5 · Portal para gestão de demandas, soluções e conhecimento corporativo.": "5 / 5 · Portal for managing requests, solutions, and corporate knowledge.",
+    "Desenvolvido em Power Automate": "Built with Power Automate",
+    "Entrar em contato pelo WhatsApp": "Contact me on WhatsApp",
+    "Baixar currículo em PDF": "Download resume PDF",
+    "Abrir menu": "Open menu",
+    "Fechar menu": "Close menu",
+    "Projeto anterior": "Previous project",
+    "Próximo projeto": "Next project",
+    "Galeria de projetos em carrossel": "Project carousel",
+    "Ir para slide 1": "Go to slide 1",
+    "Ir para slide 2": "Go to slide 2",
+    "Ir para slide 3": "Go to slide 3",
+    "Ir para slide 4": "Go to slide 4",
+    "Ir para slide 5": "Go to slide 5",
+    "Alternar tema": "Toggle theme",
+    "Ações rápidas": "Quick actions",
+    "Fechar detalhes": "Close details",
+    "Fluxo automatizado de gestão documental": "Automated document management workflow",
+    "Aplicação corporativa para simulação e governança": "Corporate application for simulation and governance",
+    "Dashboard automatizado de CapEx e Forecast": "Automated CapEx and Forecast dashboard",
+    "Arquitetura de integração e camada analítica": "Integration architecture and analytics layer",
+    "Tela inicial do Portal Corporativo de Gestão de Demandas e Soluções Digitais": "Home page of the Corporate Demand Management and Digital Solutions Portal",
+    "Email": "Email"
+  };
+
+  function translateText(text) {
+    return englishTranslations[text.replace(/\s+/g, " ").trim()] || text.replace(/\s+/g, " ").trim();
+  }
+
+  function applyLanguage(language) {
+    currentLanguage = language === "en" ? "en" : "pt";
+    var languageToggle = document.getElementById("language-toggle");
+    var textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var textNode;
+
+    while ((textNode = textWalker.nextNode())) {
+      if (!textNode.parentElement || textNode.parentElement.closest("script, style")) continue;
+      if (textNode.__portfolioPortugueseText === undefined) {
+        textNode.__portfolioPortugueseText = textNode.nodeValue;
+      }
+      var sourceText = textNode.__portfolioPortugueseText;
+      var translatedText = currentLanguage === "en" ? translateText(sourceText) : sourceText;
+      textNode.nodeValue = sourceText.match(/^\s*/)[0] + translatedText.trim() + sourceText.match(/\s*$/)[0];
+    }
+
+    document.documentElement.lang = currentLanguage === "en" ? "en" : "pt-BR";
+    document.title = currentLanguage === "en" ? englishTranslations["Portfólio Digital | Murilo Quitzau"] : "Portfólio Digital | Murilo Quitzau";
+    if (languageToggle) {
+      languageToggle.textContent = currentLanguage === "en" ? "PT" : "EN";
+      languageToggle.setAttribute("aria-label", currentLanguage === "en" ? "Switch to Portuguese" : "Switch to English");
+      languageToggle.setAttribute("aria-pressed", currentLanguage === "en" ? "true" : "false");
+    }
+    var themeToggle = document.getElementById("theme-toggle");
+    if (themeToggle) {
+      var isLightTheme = document.documentElement.getAttribute("data-theme") === "light";
+      themeToggle.textContent = currentLanguage === "en"
+        ? (isLightTheme ? "Theme: Light" : "Theme: Dark")
+        : (isLightTheme ? "Tema: Claro" : "Tema: Escuro");
+    }
+    var menuToggle = document.getElementById("menu-toggle");
+    if (menuToggle) {
+      var isMenuOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.textContent = isMenuOpen
+        ? (currentLanguage === "en" ? "Close" : "Fechar")
+        : "Menu";
+      menuToggle.setAttribute("aria-label", isMenuOpen
+        ? (currentLanguage === "en" ? "Close menu" : "Fechar menu")
+        : (currentLanguage === "en" ? "Open menu" : "Abrir menu"));
+    }
+
+    document.querySelectorAll("[data-resume-link]").forEach(function(link) {
+      var isEnglish = currentLanguage === "en";
+      link.href = isEnglish ? "Murilo%20Quitzau%20Resume.pdf" : "Murilo_Quitzau_Curriculo.pdf";
+      if (link.hasAttribute("download")) {
+        link.download = isEnglish ? "Murilo Quitzau Resume.pdf" : "Murilo_Quitzau_Curriculo.pdf";
+      }
+      if (link.classList.contains("hero-quick-link")) {
+        link.setAttribute("aria-label", isEnglish ? "Download resume PDF" : "Baixar currículo em PDF");
+        link.title = isEnglish ? "Download resume" : "Baixar currículo";
+      }
+    });
+    document.querySelectorAll("[aria-label], [alt]").forEach(function(element) {
+      ["aria-label", "alt"].forEach(function(attribute) {
+        if (!element.hasAttribute(attribute) || element === languageToggle) return;
+        var storageAttribute = attribute === "alt" ? "data-pt-alt" : "data-pt-aria-label";
+        var originalValue = element.getAttribute(storageAttribute);
+        if (originalValue === null) {
+          originalValue = element.getAttribute(attribute);
+          element.setAttribute(storageAttribute, originalValue);
+        }
+        element.setAttribute(attribute, currentLanguage === "en" ? translateText(originalValue) : originalValue);
+      });
+    });
+
+    var metaDescription = document.querySelector('meta[name="description"]');
+    var openGraphTitle = document.querySelector('meta[property="og:title"]');
+    var openGraphDescription = document.querySelector('meta[property="og:description"]');
+    if (openGraphTitle) {
+      openGraphTitle.content = currentLanguage === "en"
+        ? "Murilo Quitzau | Digital Portfolio"
+        : "Murilo Quitzau | Portfólio Digital";
+    }
+    if (openGraphDescription) {
+      openGraphDescription.content = currentLanguage === "en"
+        ? "Technology and Data Analyst experienced in Power BI, Power Platform, Databricks, Python, SQL, automation, and infrastructure projects."
+        : "Analista de Tecnologia e Dados com experiência em Power BI, Power Platform, Databricks, Python, SQL, automação e projetos de infraestrutura.";
+    }
+    if (metaDescription) {
+      metaDescription.content = currentLanguage === "en"
+        ? "Murilo Quitzau's public portfolio focused on automation, data, BI, and corporate solutions."
+        : "Portfólio público de Murilo Quitzau com foco em automação, dados, BI e desenvolvimento de soluções corporativas.";
+    }
+    var modal = document.getElementById("info-modal");
+    if (modal) {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+    if (window.updateCarouselCaption) window.updateCarouselCaption();
+  }
+
+  function initializeLanguage() {
+    var savedLanguage = localStorage.getItem(LANGUAGE_STORAGE_KEY);
+    applyLanguage(savedLanguage === "en" ? "en" : "pt");
+  }
+
+  function toggleLanguage() {
+    var nextLanguage = currentLanguage === "en" ? "pt" : "en";
+    localStorage.setItem(LANGUAGE_STORAGE_KEY, nextLanguage);
+    applyLanguage(nextLanguage);
+  }
 
   function applyTheme(theme) {
     var root = document.documentElement;
@@ -1989,7 +2350,7 @@
     if (theme === "light") {
       root.setAttribute("data-theme", "light");
       if (themeToggle) {
-        themeToggle.textContent = "Tema: Claro";
+        themeToggle.textContent = currentLanguage === "en" ? "Theme: Light" : "Tema: Claro";
         themeToggle.setAttribute("aria-pressed", "true");
       }
       return;
@@ -1997,7 +2358,7 @@
 
     root.removeAttribute("data-theme");
     if (themeToggle) {
-      themeToggle.textContent = "Tema: Escuro";
+      themeToggle.textContent = currentLanguage === "en" ? "Theme: Dark" : "Tema: Escuro";
       themeToggle.setAttribute("aria-pressed", "false");
     }
   }
@@ -2030,12 +2391,19 @@
     var nextButton = document.getElementById("carousel-next");
     var dots = Array.from(document.querySelectorAll(".carousel-dot"));
     var caption = document.getElementById("carousel-caption");
-    var captions = [
+    var captionsPortuguese = [
       "1 / 5 · Automação documental com Power Automate, Power Apps e SharePoint.",
       "2 / 5 · Aplicação corporativa para análise, simulação e governança.",
       "3 / 5 · Dashboard automatizado para CapEx, orçamento e forecast.",
       "4 / 5 · Arquitetura analítica com integração entre sistemas corporativos.",
       "5 / 5 · Portal para gestão de demandas, soluções e conhecimento corporativo."
+    ];
+    var captionsEnglish = [
+      "1 / 5 · Document automation with Power Automate, Power Apps, and SharePoint.",
+      "2 / 5 · Corporate application for analysis, simulation, and governance.",
+      "3 / 5 · Automated dashboard for CapEx, budget, and forecast.",
+      "4 / 5 · Analytics architecture integrating corporate systems.",
+      "5 / 5 · Portal for managing requests, solutions, and corporate knowledge."
     ];
     var currentIndex = 0;
     var touchStartX = 0;
@@ -2049,7 +2417,7 @@
         dot.setAttribute("aria-current", dotIndex === index ? "true" : "false");
       });
       if (caption) {
-        caption.textContent = captions[index];
+        caption.textContent = (currentLanguage === "en" ? captionsEnglish : captionsPortuguese)[index];
       }
     }
 
@@ -2108,6 +2476,9 @@
     }, { passive: true });
 
     renderCarousel(0);
+    window.updateCarouselCaption = function() {
+      renderCarousel(currentIndex);
+    };
   }
 
   function initializeInfoModal() {
@@ -2137,8 +2508,8 @@
       var benefits = Array.from(slide.querySelectorAll(".benefits-list li"));
       var techItems = Array.from(slide.querySelectorAll(".carousel-tech .chip"));
 
-      modalLabel.textContent = label ? label.textContent.trim() : "Detalhes";
-      modalTitle.textContent = title ? title.textContent.trim() : "Projeto";
+      modalLabel.textContent = label ? label.textContent.trim() : (currentLanguage === "en" ? "Details" : "Detalhes");
+      modalTitle.textContent = title ? title.textContent.trim() : (currentLanguage === "en" ? "Project" : "Projeto");
       modalText.innerHTML = paragraphs.map(function(paragraph) {
         return "<p>" + paragraph.textContent.trim() + "</p>";
       }).join("");
@@ -2150,7 +2521,9 @@
       }).join("");
 
       if (!techItems.length) {
-        modalTech.innerHTML = "<span class=\"chip\">Conteúdo visual do projeto</span>";
+        modalTech.innerHTML = currentLanguage === "en"
+          ? "<span class=\"chip\">Project visual content</span>"
+          : "<span class=\"chip\">Conteúdo visual do projeto</span>";
       }
 
       modal.classList.add("open");
@@ -2195,7 +2568,7 @@
     nav.classList.remove("menu-open");
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.textContent = "Menu";
-    menuToggle.setAttribute("aria-label", "Abrir menu");
+    menuToggle.setAttribute("aria-label", currentLanguage === "en" ? "Open menu" : "Abrir menu");
   }
 
   function initializeMobileMenu() {
@@ -2210,8 +2583,12 @@
     menuToggle.addEventListener("click", function() {
       var isOpen = nav.classList.toggle("menu-open");
       menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      menuToggle.textContent = isOpen ? "Fechar" : "Menu";
-      menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+      menuToggle.textContent = isOpen
+        ? (currentLanguage === "en" ? "Close" : "Fechar")
+        : "Menu";
+      menuToggle.setAttribute("aria-label", isOpen
+        ? (currentLanguage === "en" ? "Close menu" : "Fechar menu")
+        : (currentLanguage === "en" ? "Open menu" : "Abrir menu"));
     });
 
     navLinks.forEach(function(link) {
@@ -2265,6 +2642,7 @@
     }
   }
 
+  initializeLanguage();
   initializeTheme();
   initializeCarousel();
   initializeInfoModal();
@@ -2273,6 +2651,10 @@
   var themeToggleButton = document.getElementById("theme-toggle");
   if (themeToggleButton) {
     themeToggleButton.addEventListener("click", toggleTheme);
+  }
+  var languageToggleButton = document.getElementById("language-toggle");
+  if (languageToggleButton) {
+    languageToggleButton.addEventListener("click", toggleLanguage);
   }
 </script>
 

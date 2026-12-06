@@ -8,6 +8,7 @@ Este projeto transforma um currículo tradicional em uma apresentação interati
 
 ## Foco do conteúdo
 
+- Alternância entre português e inglês, com download do currículo no idioma selecionado
 - Sobre profissional
 - Tecnologias e nível de atuação
 - Projetos em formato de estudo de caso
@@ -26,6 +27,7 @@ Este portfólio segue uma versão pública:
 ## Estrutura
 
 - [index.html](index.html): página única com HTML, CSS e JavaScript
+- `Murilo_Quitzau_Curriculo.pdf` e `Murilo Quitzau Resume.pdf`: currículos em português e inglês
 
 ## Execução local
 
